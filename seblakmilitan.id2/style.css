@@ -1,0 +1,67 @@
+:root {
+    --kuning: #FFD200;
+    --navy: #001F3F;
+    --merah: #D32F2F;
+    --putih: #FFFFFF;
+    --abu: #F4F7F9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+body { background-color: var(--putih); color: var(--navy); overflow-x: hidden; }
+
+/* HEADER */
+header { position: fixed; width: 100%; top: 0; z-index: 1000; padding: 25px 0; transition: 0.4s; }
+header.active { background: var(--putih); padding: 12px 0; box-shadow: 0 5px 25px rgba(0,0,0,0.1); }
+.header-container { width: 90%; max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-family: 'Paytone One', sans-serif; font-size: 1.4rem; }
+.logo-img { height: 45px; }
+nav { display: flex; gap: 25px; align-items: center; }
+nav a { text-decoration: none; color: var(--navy); font-weight: 700; font-size: 0.8rem; }
+.btn-wa { background: var(--navy); color: white !important; padding: 10px 22px; border-radius: 50px; transition: 0.3s; }
+.btn-wa:hover { background: var(--merah); transform: scale(1.05); }
+
+/* HERO */
+.hero { height: 100vh; background-color: var(--kuning); display: flex; align-items: center; position: relative; overflow: hidden; padding: 0 5%; }
+.hero-content { max-width: 650px; z-index: 2; }
+.hero-label { background: var(--navy); color: white; padding: 5px 12px; border-radius: 4px; font-weight: 800; font-size: 0.75rem; margin-bottom: 20px; display: inline-block; }
+h1 { font-family: 'Paytone One', sans-serif; font-size: clamp(3rem, 7vw, 5.5rem); line-height: 1.1; margin-bottom: 20px; }
+.highlight { color: var(--merah); }
+.hero-content p { font-size: 1.1rem; margin-bottom: 35px; font-weight: 500; }
+.btn-primary { background: var(--merah); color: white; padding: 16px 35px; text-decoration: none; font-weight: 800; border-radius: 8px; display: inline-block; margin-right: 15px; }
+.btn-secondary { background: var(--navy); color: white; padding: 16px 35px; text-decoration: none; font-weight: 800; border-radius: 8px; display: inline-block; }
+
+.hero-shape { position: absolute; right: -5%; width: 45vw; height: 45vw; background: rgba(255,255,255,0.15); border-radius: 50%; z-index: 1; }
+
+/* SECTION */
+.section { padding: 90px 0; }
+.container { width: 90%; max-width: 1200px; margin: 0 auto; }
+.section-title { font-family: 'Paytone One', sans-serif; font-size: 2.5rem; text-align: center; margin-bottom: 50px; }
+
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.menu-card { background: var(--abu); border-radius: 20px; overflow: hidden; position: relative; transition: 0.3s; border: 1px solid #eee; }
+.menu-card:hover { transform: translateY(-10px); background: white; box-shadow: 0 15px 35px rgba(0,0,0,0.07); }
+.badge { position: absolute; top: 15px; left: 15px; background: var(--merah); color: white; padding: 4px 10px; font-weight: 800; font-size: 0.7rem; border-radius: 4px; z-index: 2; }
+.img-box { height: 230px; background: #ddd; display: flex; align-items: center; justify-content: center; color: #999; font-weight: bold; }
+.menu-detail { padding: 25px; }
+.menu-detail h3 { margin-bottom: 8px; font-weight: 800; }
+.menu-detail p { font-size: 0.85rem; color: #666; margin-bottom: 15px; }
+.price { font-weight: 900; color: var(--merah); font-size: 1.2rem; }
+
+/* MAPS */
+.lokasi-section { background: var(--navy); color: white; }
+.map-wrapper { height: 450px; border-radius: 20px; overflow: hidden; margin-bottom: 40px; border: 6px solid var(--kuning); }
+.branch-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.branch-item { padding: 25px; border-radius: 15px; background: rgba(255,255,255,0.05); }
+.branch-item h4 { color: var(--kuning); margin-bottom: 8px; font-weight: 800; font-size: 1.1rem; }
+.btn-map { color: var(--kuning); text-decoration: none; font-size: 0.8rem; font-weight: 700; margin-top: 10px; display: block; }
+
+footer { padding: 60px 0 30px; background: #001226; color: white; }
+.footer-flex { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.footer-links a { color: white; text-decoration: none; font-weight: 700; margin-left: 20px; font-size: 0.8rem; }
+.cp { text-align: center; opacity: 0.4; font-size: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; }
+
+@media (max-width: 768px) {
+    nav { display: none; }
+    h1 { font-size: 2.8rem; }
+    .hero-actions .btn-primary, .hero-actions .btn-secondary { width: 100%; margin: 0 0 12px 0; text-align: center; }
+}
